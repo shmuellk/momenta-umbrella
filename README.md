@@ -22,8 +22,8 @@ This repository pins the mobile app and API as Git submodules. One recursive clo
 
 | Component | Source | What to explore |
 | --- | --- | --- |
-| [Mobile app](client) | [React Native and Expo](https://github.com/shmuellk/Momenta#readme) | Hebrew layouts, image cropping, an offline demo and five Lottie animations with reduced-motion support |
-| [Backend](server) | [Express and Socket.IO](https://github.com/shmuellk/momenta_server#readme) | Session authentication, per-viewer chat events, mutual consent, photo processing and integration tests |
+| [Mobile app](https://github.com/shmuellk/Momenta/tree/2c719f13f42fa56f00cbfc0862f0ae311bb14448) | [React Native and Expo](https://github.com/shmuellk/Momenta#readme) | Hebrew layouts, image cropping, an offline demo and five Lottie animations with reduced-motion support |
+| [Backend](https://github.com/shmuellk/momenta_server/tree/0ab331f787f803c6dee7467a963c21b18792b163) | [Express and Socket.IO](https://github.com/shmuellk/momenta_server#readme) | Session authentication, per-viewer chat events, mutual consent, photo processing and integration tests |
 | [Design](https://www.figma.com/design/xE3AmkvwDCv4gTLwmjz2X7/Momenta-Studio-AI?node-id=0-1) | Figma | 42 screens and interaction states, from registration through publishing and reveal |
 
 ### How anonymous chat works
